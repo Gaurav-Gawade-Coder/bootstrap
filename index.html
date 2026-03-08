@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <h1>We Are Hiring Teacher</h1>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"> 
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                           <li><a class="dropdown-item" href="#">Action</a></li>
+                           <li><a class="dropdown-item" href="#">Another action</a></li>
+                           <li><hr class="dropdown-divider"></li>
+                           <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                   <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav><br>
+    <div class="card" style="width: 18rem;"><br>
+  <img src="data:image/png;base64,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" class="card-img-top" alt="Sample HTML image" width="70" height="140">
+  <div class="card-body">
+    <p class="card-text">It is the HTML logo that specify this image is of HTML.</p>
+  </div>
+</div>
+<br>
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="data:image/png;base64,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" class="d-block w-50" alt="Sample CSS image"height="250" >
+    </div>
+    <div class="carousel-item">
+        <img src="data:image/png;base64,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" class="d-block w-45" alt="Sample JS image"height="200">
+    </div>
+    <div class="carousel-item">
+        <img src="data:image/png;base64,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" class="d-block w-50" alt="Sample PHP image">
+    </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div><br><br>
+<h1> This Programming Language Are Available In Our Institute</h1>
+<div class="container text-center">
+  <div class="row justify-content-start">
+    <div class="col-4">
+      <h2>HTML</h2>
+    </div>
+    <div class="col-4">
+      <h2>CSS</h2>
+    </div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-4">
+      <h2>JavaScript</h2>
+    </div>
+    <div class="col-4">
+      <h2>PHP</h2>
+    </div>
+  </div>
+  <div class="row justify-content-end">
+    <div class="col-4">
+      <h2>Python</h2>
+    </div>
+    <div class="col-4">
+      <h2>C</h2>
+    </div>
+  </div>
+  <div class="row justify-content-around">
+    <div class="col-4">
+      <h2>C++</h2>
+    </div>
+    <div class="col-4">
+      <h2>C#</h2>
+    </div>
+  </div>
+  <div class="row justify-content-between">
+    <div class="col-4">
+      <h2>Java</h2>
+    </div>
+    <div class="col-4">
+      <h2>SQL</h2>
+    </div>
+  </div>
+  <div class="row justify-content-evenly">
+    <div class="col-4">
+      <h2>R</h2>
+    </div>
+    <div class="col-4">
+      <h2>COBOL</h2>
+    </div>
+  </div>
+</div><br><br>
+<h1>Register (If You Are Interested To Teach Any 2 Languages)</h1>
+<form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Email</label>
+    <input type="email" class="form-control" id="inputEmail4">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Password</label>
+    <input type="password" class="form-control" id="inputPassword4">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Address</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress2" class="form-label">Address 2</label>
+    <input type="text" class="form-control" id="inputAddress2" placeholder="Apartment, studio, or floor">
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">City</label>
+    <input type="text" class="form-control" id="inputCity">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">State</label>
+    <select id="inputState" class="form-select">
+      <option selected>Choose</option>
+      <option>Andhra-Pradesh</option>
+      <option>Arunachal-Pradesh</option>
+      <option>Bihar</option>
+      <option>Delhi</option>
+      <option>Gujarat</option>
+      <option>Goa</option>
+      <option>Jammu</option>
+      <option>Kashmir</option>
+      <option>Maharashtra</option>
+      <option>Mizoram</option>
+      <option>Madhy-Pradesh</option>
+      <option>Nagaland</option>
+      <option>Punjab</option>
+      <option>TamilNadu</option>
+      <option>Uttar-Pradesh</option>
+      <option>Zarakhand</option>
+
+      
+    </select>
+  </div>
+  <div class="col-md-2">
+    <label for="inputZip" class="form-label">Zip</label>
+    <input type="text" class="form-control" id="inputZip">
+  </div>
+  <div class="col-12">
+    <div class="form-check">
+      </div>
+  </div>
+
+</form>
+<div class="mb-3">
+  <label for="formFile" class="form-label"><h5>10th Marksheet</h5></label>
+  <input class="form-control" type="file" id="formFile">
+</div>
+<div class="mb-3">
+  <label for="formFileMultiple" class="form-label"><h5>12th Marksheet</h5></label>
+  <input class="form-control" type="file" id="formFileMultiple" multiple>
+</div>
+<div class="mb-3">
+  <label for="formFileDisabled" class="form-label"><h5>UG Degree Marksheet</h5></label>
+  <input class="form-control" type="file" id="formFileDisabled" disabled>
+</div>
+<div class="mb-3">
+  <label for="formFileSm" class="form-label"><h5>CV</h5></label>
+  <input class="form-control form-control-sm" id="formFileSm" type="file">
+</div>
+<div>
+  <label for="formFileLg" class="form-label"><h5>Resume</h5></label>
+  <input class="form-control form-control-lg" id="formFileLg" type="file">
+</div><br><br>
+<label for="range4" class="form-label">Distance From Vimannagar in KM</label>
+<input type="range" class="form-range" min="0" max="40" value="50" id="range4">
+<output for="range4" id="rangeValue" aria-hidden="true"></output>
+
+<script>
+  // This is an example script, please modify as needed
+  const rangeInput = document.getElementById('range4');
+  const rangeOutput = document.getElementById('rangeValue');
+
+  // Set initial value
+  rangeOutput.textContent = rangeInput.value;
+
+  rangeInput.addEventListener('input', function() {
+    rangeOutput.textContent = this.value;
+  });
+</script><br><br>
+<form>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form><br><br>
+</body>
+</html>
